@@ -2,7 +2,7 @@
 
 The client application for Taskaat, a lightweight team task board. Built with Next.js.
 
-This is the **frontend** repository. The backend API lives in a separate repository: `<add backend repo link here>`
+This is the **frontend** repository. The backend API lives in a separate repository: `https://github.com/Mo0Hamdy/Taskaat-backend`
 
 ## Tech Stack
 Next.js (App Router), Redux Toolkit, Material UI (MUI), Tailwind CSS
@@ -71,8 +71,6 @@ See `.env.local.example` for a ready-to-copy template.
 ## Test Accounts
 See the backend repository's README for seeded Admin/Member credentials (`npm run seed` in the backend project).
 
-## Live Demo
-- App URL: _add Vercel URL here after deployment_
 
 ## Related
-- Backend repository: `<add backend repo link here>`
+- Backend repository: `https://github.com/Mo0Hamdy/Taskaat-backend`
